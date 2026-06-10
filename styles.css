@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background-color: #EFD2CB; */
+    /* background-color: #CCD7C5; */
+    
+}
+body {
+    background-color: #CCD7C5;
+}
+.momo-signature-regular {
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bricolage-grotesque-opsz-12-wght-200 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+#main-title {
+    text-align: center;
+}
+.title {
+    text-align: center;
+    margin-top: 20px;
+    color: #95AB87;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+.description {
+    width: 80%;
+    margin: 20px auto;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 200;
+    color: #731C37;
+}
+.list-icon{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+#image-container{
+    text-align: center;
+    width: 100%;
+    height: auto;
+}
+.img-dev{
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+.table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+.table-title{
+    background-color: #B52C57;
+    color: white;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 10px;
+}
+.table-txt{
+    background-color: #F0DAD1;
+    color: #B52C57;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    padding: 10px;
+}
+.highlight {
+    color: #B52C57;
+    font-weight: 400;
+    background-color: #EFD2CB80;
+}
+.description-list {
+    margin-top: 10px;
+    margin: 20px auto;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 200;
+    color: #731C37;
+    margin-left: 150px;
+}
+.footer-text {
+    text-align: center;
+    padding: 7px;
+    background-color: #829970;
+    color: #CCD7C5;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+ul {
+    list-style-type: square;
+}
+
+li {
+    color: #586C4B;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #731C37; 
+    border-radius: 10px;
+    border: 3px solid #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #B52C57; 
+}
